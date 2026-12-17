@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "baseline_date": "1928-01-31",
-  "current_date": "1928-03-02",
-  "revision": 3,
+  "current_date": "1928-03-10",
+  "revision": 4,
   "events": [
     {
       "id": "H2807-map",
@@ -31,6 +31,17 @@
           "lon": 25.59,
           "title": "捷尔诺波尔方向 · 德军推进",
           "min": 4
+        }
+      ]
+    },
+    {
+      "id": "L19280310-CHAOYANG-map",
+      "date": "1928-03-10",
+      "title": "中国联合军收复朝阳",
+      "changes": [
+        {
+          "province_id": "211300",
+          "controller": "all"
         }
       ]
     }
