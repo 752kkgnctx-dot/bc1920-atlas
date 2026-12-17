@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "baseline_date": "1928-01-31",
-  "current_date": "1928-03-10",
-  "revision": 4,
+  "current_date": "1928-03-15",
+  "revision": 5,
   "events": [
     {
       "id": "H2807-map",
@@ -42,6 +42,33 @@
         {
           "province_id": "211300",
           "controller": "all"
+        }
+      ]
+    },
+    {
+      "id": "L19280315-PRUSSIA-map",
+      "date": "1928-03-15",
+      "title": "瓦尔米亚省普鲁士公国独立；柯尼斯堡登陆成功",
+      "changes": [
+        {
+          "province_id": "POL-3139",
+          "controller": "prussia"
+        }
+      ],
+      "war_notes": [
+        {
+          "id": "konigsberg-1928",
+          "lat": 54.71,
+          "lon": 20.51,
+          "title": "柯尼斯堡 · 德军登陆成功，控制范围待定",
+          "min": 4
+        },
+        {
+          "id": "ternopil-1928",
+          "lat": 49.55,
+          "lon": 25.59,
+          "title": "捷尔诺波尔 · 德军突袭受阻，战线仍争夺",
+          "min": 4
         }
       ]
     }
