@@ -56,6 +56,10 @@
     "contested": {
       "name": "军事争夺区",
       "color": "#B4A89A"
+    },
+    "prussia": {
+      "name": "普鲁士公国",
+      "color": "#8C729D"
     }
   }
 }
