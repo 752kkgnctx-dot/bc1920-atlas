@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "checkpoint_date": "1928-02-16",
+  "checkpoint_description": "此前历史保留在既有档案，地图保留在 events.json；本日志自接入 v0.23 后追加新事实。初始化不产生剧情。",
+  "entries": []
+}
