@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "baseline_date": "1928-01-31",
-  "current_date": "1928-03-16",
-  "revision": 6,
+  "current_date": "1928-03-22",
+  "revision": 7,
   "events": [
     {
       "id": "H2807-map",
@@ -86,6 +86,17 @@
         {
           "id": "konigsberg-1928",
           "remove": true
+        }
+      ]
+    },
+    {
+      "id": "L19280322-SAKHALIN-map",
+      "date": "1928-03-22",
+      "title": "日本占领库页岛（按玩家授权采用萨哈林州地块）",
+      "changes": [
+        {
+          "province_id": "RUS-2616",
+          "controller": "j"
         }
       ]
     }
