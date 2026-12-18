@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "baseline_date": "1928-01-31",
-  "current_date": "1928-03-15",
-  "revision": 5,
+  "current_date": "1928-03-16",
+  "revision": 6,
   "events": [
     {
       "id": "H2807-map",
@@ -69,6 +69,23 @@
           "lon": 25.59,
           "title": "捷尔诺波尔 · 德军突袭受阻，战线仍争夺",
           "min": 4
+        }
+      ]
+    },
+    {
+      "id": "L19280316-KONIGSBERG-map",
+      "date": "1928-03-16",
+      "title": "德军攻占柯尼斯堡（加里宁格勒）",
+      "changes": [
+        {
+          "province_id": "RUS-2324",
+          "controller": "g"
+        }
+      ],
+      "war_notes": [
+        {
+          "id": "konigsberg-1928",
+          "remove": true
         }
       ]
     }
