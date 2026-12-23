@@ -1,0 +1,3 @@
+# 技术架构
+仓库 752kkgnctx-dot/bc1920-atlas，main；GitHub Pages 地图 index.html。countries.json 控制方字典，territories.json 基准疆域，events.json 含 schema、baseline_date、current_date、revision、events；事件 changes 为 province_id/controller，war_notes 可添加或按 id remove。国内现代市级地块，海外 Natural Earth ADM1，旅顺独立210212；海外编号优先 adm1_code。地图以行政单元抽象，不宣称精确战线。历史滑块基准1928-01-31，轮询约30秒；增量样式与边界缓存。实际渲染需测试。
+memory/ 保存世界档案；QUICKSTART.md 为 V0.27 单文件启动，旧 BOOTSTRAP.md/README.md 冲突时以新版为准。新历史优先 memory/segments/ 独立 JSON，旧 live_log.json 保留；地图正式变化立即读改写核验。快照需维护更新，不会自动刷新。developer/ 技术记忆；agent/ 协作记忆。主游戏普通对话，维护可用普通对话或 Work。
