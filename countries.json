@@ -60,6 +60,10 @@
     "prussia": {
       "name": "普鲁士公国",
       "color": "#8C729D"
+    },
+    "pol_prussia": {
+      "name": "波兰-普鲁士公国",
+      "color": "#A17EAA"
     }
   }
 }
