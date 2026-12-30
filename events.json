@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "baseline_date": "1928-01-31",
-  "current_date": "1928-03-22",
-  "revision": 7,
+  "current_date": "1928-04-04",
+  "revision": 8,
   "events": [
     {
       "id": "H2807-map",
@@ -97,6 +97,67 @@
         {
           "province_id": "RUS-2616",
           "controller": "j"
+        }
+      ]
+    },
+    {
+      "id": "L19280329-POLAND-SUCCESSION-map",
+      "date": "1928-03-29",
+      "title": "波兰大公病逝；东普鲁士提出继承主权要求",
+      "changes": []
+    },
+    {
+      "id": "L19280404-POL-PRUSSIA-map",
+      "date": "1928-04-04",
+      "title": "波兰与东普鲁士公国合并，波兰-普鲁士公国成立并受德国册封",
+      "changes": [
+        {
+          "province_id": "POL-3146",
+          "controller": "pol_prussia"
+        },
+        {
+          "province_id": "POL-3170",
+          "controller": "pol_prussia"
+        },
+        {
+          "province_id": "POL-3152",
+          "controller": "pol_prussia"
+        },
+        {
+          "province_id": "POL-3150",
+          "controller": "pol_prussia"
+        },
+        {
+          "province_id": "POL-3139",
+          "controller": "pol_prussia"
+        },
+        {
+          "province_id": "POL-3151",
+          "controller": "pol_prussia"
+        },
+        {
+          "province_id": "POL-3140",
+          "controller": "pol_prussia"
+        },
+        {
+          "province_id": "POL-3148",
+          "controller": "pol_prussia"
+        },
+        {
+          "province_id": "POL-3147",
+          "controller": "pol_prussia"
+        },
+        {
+          "province_id": "POL-3145",
+          "controller": "pol_prussia"
+        },
+        {
+          "province_id": "POL-3144",
+          "controller": "pol_prussia"
+        },
+        {
+          "province_id": "POL-3149",
+          "controller": "pol_prussia"
         }
       ]
     }
