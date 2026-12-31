@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "baseline_date": "1928-01-31",
-  "current_date": "1928-04-10",
-  "revision": 9,
+  "current_date": "1928-05-01",
+  "revision": 10,
   "events": [
     {
       "id": "H2807-map",
@@ -187,6 +187,12 @@
           "min": 4
         }
       ]
+    },
+    {
+      "id": "L19280501-ZHAO-ELECTION-LAW-map",
+      "date": "1928-05-01",
+      "title": "昭王国选举法通过，改革首相产生程序",
+      "changes": []
     }
   ]
 }
