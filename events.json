@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "baseline_date": "1928-01-31",
-  "current_date": "1928-05-01",
-  "revision": 10,
+  "current_date": "1928-05-12",
+  "revision": 11,
   "events": [
     {
       "id": "H2807-map",
@@ -192,6 +192,12 @@
       "id": "L19280501-ZHAO-ELECTION-LAW-map",
       "date": "1928-05-01",
       "title": "昭王国选举法通过，改革首相产生程序",
+      "changes": []
+    },
+    {
+      "id": "L19280512-ZHAO-PARTIES-map",
+      "date": "1928-05-12",
+      "title": "昭王国中华复兴党与保守党成立",
       "changes": []
     }
   ]
