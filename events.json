@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "baseline_date": "1928-01-31",
-  "current_date": "1928-04-04",
-  "revision": 8,
+  "current_date": "1928-04-10",
+  "revision": 9,
   "events": [
     {
       "id": "H2807-map",
@@ -158,6 +158,33 @@
         {
           "province_id": "POL-3149",
           "controller": "pol_prussia"
+        }
+      ]
+    },
+    {
+      "id": "L19280410-VOLYN-OFFENSIVE-map",
+      "date": "1928-04-10",
+      "title": "德军夺取沃伦州；罗夫诺及捷尔诺波尔方向攻势仍在进行",
+      "changes": [
+        {
+          "province_id": "UKR-318",
+          "controller": "g"
+        }
+      ],
+      "war_notes": [
+        {
+          "id": "rivne-1928",
+          "lat": 50.62,
+          "lon": 26.25,
+          "title": "罗夫诺方向 · 德军推进，州府仍由俄军控制",
+          "min": 4
+        },
+        {
+          "id": "ternopil-1928",
+          "lat": 49.55,
+          "lon": 25.59,
+          "title": "捷尔诺波尔 · 德军持续进攻，城区未克",
+          "min": 4
         }
       ]
     }
